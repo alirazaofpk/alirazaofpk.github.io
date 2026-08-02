@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Raza | Link in Bio</title>
+    <!-- FontAwesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            background: #1e1e1e;
+            border: 1px solid #2d2d2d;
+            border-radius: 20px;
+            padding: 40px 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .handle {
+            color: #888888;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .bio {
+            font-size: 14px;
+            color: #cccccc;
+            margin-bottom: 30px;
+            line-height: 1.5;
+            padding: 0 10px;
+        }
+
+        /* Links Section */
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #2a2a2a;
+            border: 1px solid #333333;
+            padding: 14px 20px;
+            border-radius: 12px;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: all 0.2s ease;
+        }
+
+        .link-btn i.fa-brands {
+            font-size: 18px;
+            width: 24px;
+        }
+
+        .link-content {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .link-btn:hover {
+            background: #333333;
+            border-color: #555555;
+            transform: translateY(-2px);
+        }
+
+        .link-btn:hover .arrow {
+            transform: translateX(4px);
+        }
+
+        .arrow {
+            font-size: 12px;
+            color: #888888;
+            transition: transform 0.2s ease;
+        }
+
+        /* Footer */
+        .footer {
+            font-size: 12px;
+            color: #777777;
+            border-top: 1px solid #2d2d2d;
+            padding-top: 15px;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Profile Info -->
+        <h1>Ali Raza</h1>
+        <div class="handle">@AliRazaDotpk</div>
+        <p class="bio">Content Creator & Gamer<br>Catch my gaming live streams and videos across my platforms!</p>
+
+        <!-- Social & Platform Links -->
+        <div class="links-list">
+            <a href="https://youtube.com/@AliRazaDotpk" target="_blank" class="link-btn">
+                <div class="link-content">
+                    <i class="fa-brands fa-youtube" style="color: #ff0000;"></i>
+                    <span>YouTube</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://instagram.com/AliRazaDotpk" target="_blank" class="link-btn">
+                <div class="link-content">
+                    <i class="fa-brands fa-instagram" style="color: #e1306c;"></i>
+                    <span>Instagram</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://facebook.com/AliRazaDotpk" target="_blank" class="link-btn">
+                <div class="link-content">
+                    <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+                    <span>Facebook</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://tiktok.com/@AliRazaDotpk" target="_blank" class="link-btn">
+                <div class="link-content">
+                    <i class="fa-brands fa-tiktok" style="color: #ffffff;"></i>
+                    <span>TikTok</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://twitter.com/AliRazaDotpk" target="_blank" class="link-btn">
+                <div class="link-content">
+                    <i class="fa-brands fa-x-twitter" style="color: #ffffff;"></i>
+                    <span>Twitter (X)</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="https://snapchat.com/add/AliRazaDotpk" target="_blank" class="link-btn">
+                <div class="link-content">
+                    <i class="fa-brands fa-snapchat" style="color: #fffc00;"></i>
+                    <span>Snapchat</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+        </div>
+
+        <!-- Footer / Domain info -->
+        <div class="footer">
+            &copy; 2026 <a href="https://aliraza.pk">aliraza.pk</a>. All rights reserved.
+        </div>
+    </div>
+
+    <script>
+        // Simple click tracking logger
+        document.addEventListener("DOMContentLoaded", () => {
+            const links = document.querySelectorAll(".link-btn");
+            links.forEach(link => {
+                link.addEventListener("click", () => {
+                    console.log(`Redirecting to: ${link.href}`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
