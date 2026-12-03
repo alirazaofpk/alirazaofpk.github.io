@@ -3,26 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no, email=no, address=no">
     <title>Ali Raza (@AliRazaDotpk) | Aliraza.pk</title>
-    <meta name="description" content="Official personal page of Ali Raza (@AliRazaDotpk) — Social Media Influencer creating daily vlogs, infotainment videos, and shorts.">
+    <meta name="description" content="Official personal page of Ali Raza (@AliRazaDotpk) — Creating daily vlogs, shorts, infotainment videos and live streams.">
 
     <style>
         /* =====================================================================
-           SWISS BENTO DESIGN TOKENS & RESET (Zero External Dependencies)
+           HIGH-DPI DAYLIGHT PERSONAL HUB TOKENS & RESET
            ===================================================================== */
         :root {
-            --bg-canvas: #f1f5f9;
-            --tile-bg: #ffffff;
-            --tile-tint: #f8fafc;
+            --bg-canvas: #f8fafc;
+            --card-bg: #ffffff;
+            --border-crisp: #cbd5e1;
             --border-subtle: #e2e8f0;
-            --border-strong: #cbd5e1;
-            --text-primary: #0f172a;
-            --text-secondary: #334155;
-            --text-muted: #64748b;
-            --accent-bg: #0f172a;
-            --accent-text: #ffffff;
-            --email-accent: #0284c7;
-            --shadow-bento: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+            --text-primary: #09090b;
+            --text-secondary: #1e293b;
+            --text-muted: #475569;
+            --yt-red: #ff0000;
+            --yt-red-hover: #dc2626;
+            --shadow-crisp: 0 1px 2px rgba(9, 9, 11, 0.05), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
         }
 
         *, *::before, *::after {
@@ -36,9 +35,11 @@
             min-height: 100dvh;
             background-color: var(--bg-canvas);
             color: var(--text-primary);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+            font-feature-settings: "kern" 1, "liga" 1, "cv02" 1, "cv03" 1, "cv04" 1;
             -webkit-text-size-adjust: 100%;
             text-size-adjust: 100%;
             overflow-x: hidden;
@@ -51,212 +52,173 @@
             padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
         }
 
+        svg {
+            shape-rendering: geometricPrecision;
+            display: block;
+        }
+
         /* =====================================================================
-           BENTO GRID CONTAINER (Full-Width Mobile-First 100dvh Fit)
+           MAIN CONTAINER
            ===================================================================== */
-        .bento-shell {
+        .hub-container {
             flex: 1;
             width: 100%;
             max-width: 480px;
             margin: 0 auto;
-            padding: 10px 12px 4px;
+            padding: 24px 16px 12px;
             display: flex;
             flex-direction: column;
-            justify-content: center;
-            gap: 8px;
-        }
-
-        .bento-tile {
-            width: 100%;
-            background: var(--tile-bg);
-            border: 1px solid var(--border-subtle);
-            border-radius: 18px;
-            padding: 13px 14px;
-            box-shadow: var(--shadow-bento);
-            animation: tileFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) backwards;
-        }
-
-        .bento-tile:nth-child(1) { animation-delay: 0.02s; }
-        .bento-tile:nth-child(2) { animation-delay: 0.06s; }
-        .bento-tile:nth-child(3) { animation-delay: 0.10s; }
-        .bento-tile:nth-child(4) { animation-delay: 0.14s; }
-
-        @keyframes tileFadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(6px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Tile Section Header */
-        .tile-header {
-            display: flex;
-            align-items: center;
             justify-content: space-between;
-            margin-bottom: 9px;
-        }
-
-        .tile-label {
-            font-size: 10.5px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.14em;
-            color: var(--text-muted);
+            gap: 20px;
         }
 
         /* =====================================================================
-           1. TOP HERO TILE (Centered Name + Bio Below)
+           1. TOP IDENTITY & BOXED CONTENT CREATOR CARD
            ===================================================================== */
-        .hero-top-row {
+        .top-section {
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
             text-align: center;
-            gap: 8px;
         }
 
-        .hero-identity {
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .main-title {
-            font-size: 28px;
-            font-weight: 800;
-            letter-spacing: -0.03em;
+        .main-name {
+            font-size: 36px;
+            font-weight: 900;
+            letter-spacing: -0.035em;
             line-height: 1.05;
             color: var(--text-primary);
         }
 
-        .subtitle {
-            margin-top: 3px;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.16em;
-            color: var(--text-muted);
+        .creator-board {
+            margin-top: 18px;
+            width: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-crisp);
+            border-radius: 16px;
+            padding: 16px 18px;
+            box-shadow: var(--shadow-crisp);
+            text-align: center;
         }
 
-        .hero-divider {
-            height: 1px;
-            background-color: var(--border-subtle);
-            margin: 9px 0 8px;
+        .creator-heading {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--text-primary);
         }
 
         .bio-text {
-            font-size: 13px;
-            line-height: 1.38;
+            margin-top: 8px;
+            font-size: 14px;
+            line-height: 1.52;
             color: var(--text-secondary);
-            text-align: center;
-            font-weight: 400;
+            font-weight: 450;
         }
 
         /* =====================================================================
-           2. YOUTUBE SECTION TILE (3 Crisp Vertical Mini-Cards)
+           2. PROMINENT YOUTUBE SECTION
            ===================================================================== */
-        .yt-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 7px;
-        }
-
-        .yt-mini-card {
+        .youtube-section {
+            margin-top: 10px;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
-            text-decoration: none;
-            background-color: var(--tile-tint);
-            border: 1px solid var(--border-subtle);
-            border-radius: 13px;
-            padding: 9px 5px;
-            transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
-            -webkit-tap-highlight-color: transparent;
         }
 
-        .yt-mini-card:active {
-            transform: scale(0.96);
-            background-color: #fef2f2;
-            border-color: #fecaca;
+        .yt-heading {
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            color: var(--yt-red);
+            line-height: 1.1;
         }
 
-        @media (hover: hover) {
-            .yt-mini-card:hover {
-                transform: translateY(-2px);
-                background-color: #fef2f2;
-                border-color: #fca5a5;
-            }
-        }
-
-        .yt-icon-circle {
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background-color: #fee2e2;
-            color: #dc2626;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background-color 0.18s ease, color 0.18s ease;
-        }
-
-        .yt-icon-circle svg {
-            width: 19px;
-            height: 19px;
-        }
-
-        @media (hover: hover) {
-            .yt-mini-card:hover .yt-icon-circle {
-                background-color: #dc2626;
-                color: #ffffff;
-            }
-        }
-
-        .yt-title {
-            margin-top: 6px;
-            font-size: 12px;
-            font-weight: 700;
+        .yt-channel-name {
+            margin-top: 8px;
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
             color: var(--text-primary);
             line-height: 1.15;
         }
 
         .yt-handle {
-            margin-top: 2px;
-            font-size: 10.5px;
-            font-weight: 500;
+            margin-top: 3px;
+            font-size: 14.5px;
+            font-weight: 600;
             color: var(--text-muted);
-            max-width: 100%;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            white-space: nowrap;
+            letter-spacing: -0.01em;
         }
 
-        /* =====================================================================
-           3. SOCIAL MEDIA PLATFORMS TILE (3x2 Compact Grid)
+        .yt-circle-btn {
+            margin-top: 14px;
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            background-color: var(--yt-red);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(255, 0, 0, 0.24), 0 0 0 1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .yt-circle-btn svg {
+            width: 32px;
+            height: 32px;
+        }
+
+        .yt-circle-btn:active {
+            transform: scale(0.94);
+        }
+
+        @media (hover: hover) {
+            .yt-circle-btn:hover {
+                background-color: var(--yt-red-hover);
+                transform: translateY(-2px);
+                box-shadow: 0 10px 22px rgba(255, 0, 0, 0.3);
+            }
+        }
+                /* =====================================================================
+           3. SOCIAL MEDIA & CENTERED CONTACT CLUSTER
            ===================================================================== */
-        .social-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            column-gap: 6px;
-            row-gap: 9px;
+        .bottom-cluster {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            padding-bottom: 6px;
         }
 
-        .social-item {
+        .social-section {
+            width: 100%;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
-            text-decoration: none;
-            padding: 2px;
-            -webkit-tap-highlight-color: transparent;
+        }
+
+        .section-title {
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--text-primary);
+        }
+
+        .social-row {
+            margin-top: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: nowrap;
         }
 
         .social-circle {
@@ -266,8 +228,12 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            border: 1px solid transparent;
-            transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+            text-decoration: none;
+            color: #ffffff;
+            flex-shrink: 0;
+            box-shadow: 0 2px 6px rgba(9, 9, 11, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+            -webkit-tap-highlight-color: transparent;
         }
 
         .social-circle svg {
@@ -275,371 +241,205 @@
             height: 20px;
         }
 
-        .social-item:active .social-circle {
-            transform: scale(0.93);
+        .social-circle:active {
+            transform: scale(0.92);
         }
 
         @media (hover: hover) {
-            .social-item:hover .social-circle {
+            .social-circle:hover {
                 transform: translateY(-2px);
+                box-shadow: 0 6px 14px rgba(9, 9, 11, 0.18);
             }
         }
 
-        /* Crisp Light-Theme Platform Brand Tints */
-        .fb-tint {
-            background-color: #eff6ff;
-            color: #1d4ed8;
-            border-color: #dbeafe;
-        }
-        @media (hover: hover) {
-            .social-item:hover .fb-tint {
-                background-color: #1d4ed8;
-                color: #ffffff;
-            }
-        }
+        /* Official Brand Colors */
+        .brand-fb { background-color: #1877f2; }
+        .brand-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+        .brand-x  { background-color: #09090b; }
+        .brand-x svg { width: 17px; height: 17px; }
+        .brand-tt { background-color: #09090b; }
+        .brand-sc { background-color: #fffc00; color: #09090b; }
+        .brand-wa { background-color: #25d366; }
 
-        .ig-tint {
-            background-color: #fdf2f8;
-            color: #db2777;
-            border-color: #fce7f3;
-        }
-        @media (hover: hover) {
-            .social-item:hover .ig-tint {
-                background-color: #db2777;
-                color: #ffffff;
-            }
-        }
-
-        .tt-tint {
-            background-color: #f0fdfa;
-            color: #0f766e;
-            border-color: #ccfbf1;
-        }
-        @media (hover: hover) {
-            .social-item:hover .tt-tint {
-                background-color: #0f172a;
-                color: #2dd4bf;
-            }
-        }
-
-        .x-tint {
-            background-color: #f1f5f9;
-            color: #0f172a;
-            border-color: #e2e8f0;
-        }
-        .x-tint svg {
-            width: 17px;
-            height: 17px;
-        }
-        @media (hover: hover) {
-            .social-item:hover .x-tint {
-                background-color: #0f172a;
-                color: #ffffff;
-            }
-        }
-
-        .sc-tint {
-            background-color: #fefce8;
-            color: #ca8a04;
-            border-color: #fef08a;
-        }
-        @media (hover: hover) {
-            .social-item:hover .sc-tint {
-                background-color: #facc15;
-                color: #0f172a;
-            }
-        }
-
-        .wa-tint {
-            background-color: #ecfdf5;
-            color: #059669;
-            border-color: #d1fae5;
-        }
-        @media (hover: hover) {
-            .social-item:hover .wa-tint {
-                background-color: #059669;
-                color: #ffffff;
-            }
-        }
-
-        .social-label {
-            margin-top: 4px;
-            font-size: 11.5px;
-            font-weight: 700;
-            color: var(--text-primary);
-            line-height: 1.15;
-        }
-
-        /* =====================================================================
-           4. CONTACT ACTION TILE (Distinct Tinted Swiss Bento Card)
-           ===================================================================== */
-        .contact-tile {
-            background-color: var(--tile-tint);
-            border: 1px solid var(--border-strong);
-            padding: 11px 14px;
-        }
-
-        .contact-body {
+        /* Centered Contact Section (Plain Text Email) */
+        .contact-section {
+            width: 100%;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            justify-content: space-between;
-            gap: 10px;
+            text-align: center;
         }
 
-        .contact-text {
-            font-size: 12.5px;
-            line-height: 1.38;
+        .contact-message {
+            margin-top: 6px;
+            max-width: 340px;
+            font-size: 13px;
+            line-height: 1.48;
             color: var(--text-secondary);
-            text-align: left;
+            font-weight: 450;
         }
 
-        .contact-email {
-            display: inline-block;
-            font-weight: 700;
+        .contact-email-text {
+            font-weight: 800;
             color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        .mail-badge {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            background-color: #e0f2fe;
-            color: #0284c7;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            text-decoration: none;
-            transition: background-color 0.18s ease, color 0.18s ease;
-        }
-
-        .mail-badge svg {
-            width: 18px;
-            height: 18px;
-        }
-
-        @media (hover: hover) {
-            .mail-badge:hover {
-                background-color: #0284c7;
-                color: #ffffff;
-            }
+            user-select: all;
         }
 
         /* =====================================================================
-           5. FOOTER (Centered Inside 100dvh Viewport)
+           4. FOOTER
            ===================================================================== */
         .site-footer {
-            padding: 4px 12px 9px;
+            padding: 8px 16px 14px;
             text-align: center;
-            font-size: 11px;
+            font-size: 11.5px;
             color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
         }
 
         .site-footer a {
-            color: var(--text-secondary);
+            color: var(--text-primary);
             font-weight: 700;
             text-decoration: none;
         }
 
         .site-footer a:hover {
-            color: var(--text-primary);
+            text-decoration: underline;
         }
 
-        /* =====================================================================
-           RESPONSIVE ADJUSTMENTS FOR LARGER PHONES & TABLETS
-           ===================================================================== */
         @media (min-width: 480px) {
-            .bento-shell {
-                padding: 16px 16px 8px;
-                gap: 11px;
+            .hub-container {
+                padding: 32px 20px 16px;
             }
-            .bento-tile {
-                padding: 16px 18px;
+            .main-name {
+                font-size: 40px;
             }
-            .main-title {
-                font-size: 32px;
+            .creator-board {
+                padding: 18px 22px;
             }
             .bio-text {
                 font-size: 14.5px;
             }
-            .yt-icon-circle {
-                width: 44px;
-                height: 44px;
+            .yt-heading {
+                font-size: 26px;
+            }
+            .yt-channel-name {
+                font-size: 23px;
+            }
+            .yt-circle-btn {
+                width: 72px;
+                height: 72px;
+            }
+            .social-row {
+                gap: 12px;
             }
             .social-circle {
-                width: 46px;
-                height: 46px;
+                width: 44px;
+                height: 44px;
             }
         }
     </style>
 </head>
 <body>
 
-    <!-- =========================================================================
-         SWISS BENTO GRID HUB (Single-Screen 100dvh Fit)
-         ========================================================================= -->
-    <main class="bento-shell">
+    <main class="hub-container">
 
-        <!-- 1. TOP HERO TILE -->
-        <section class="bento-tile" aria-label="Profile Overview">
-            <div class="hero-top-row">
-                <div class="hero-identity">
-                    <h1 class="main-title">Ali Raza</h1>
-                    <p class="subtitle">Ordinary Human</p>
-                </div>
-            </div>
+        <!-- 1. TOP IDENTITY & BOXED CONTENT CREATOR -->
+        <section class="top-section" aria-label="Profile Overview">
+            <h1 class="main-name">Ali Raza</h1>
 
-            <div class="hero-divider" role="separator"></div>
-
-            <p class="bio-text">
-                Aoa, myself Ali Raza. I create daily vlogs, infotainment videos and shorts. Follow my social media accounts to get latest updates.
-            </p>
-        </section>
-        <!-- 2. YOUTUBE SECTION TILE -->
-        <section class="bento-tile" aria-labelledby="youtube-heading">
-            <div class="tile-header">
-                <h2 id="youtube-heading" class="tile-label">YouTube</h2>
-            </div>
-
-            <div class="yt-grid">
-                <!-- Main Channel -->
-                <a href="https://www.youtube.com/@AliRazaDotpk" target="_blank" rel="noopener noreferrer"
-                   aria-label="Ali Raza Main Channel (@AliRazaDotpk)" class="yt-mini-card">
-                    <span class="yt-icon-circle">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                        </svg>
-                    </span>
-                    <span class="yt-title">Ali Raza</span>
-                    <span class="yt-handle">@AliRazaDotpk</span>
-                </a>
-
-                <!-- Second Channel -->
-                <a href="https://www.youtube.com/@AliRazaMore" target="_blank" rel="noopener noreferrer"
-                   aria-label="Ali Raza More (@AliRazaMore)" class="yt-mini-card">
-                    <span class="yt-icon-circle">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                        </svg>
-                    </span>
-                    <span class="yt-title">Ali Raza More</span>
-                    <span class="yt-handle">@AliRazaMore</span>
-                </a>
-
-                <!-- Third Channel -->
-                <a href="https://www.youtube.com/@AliRazaClips" target="_blank" rel="noopener noreferrer"
-                   aria-label="Ali Raza Clips (@AliRazaClips)" class="yt-mini-card">
-                    <span class="yt-icon-circle">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                        </svg>
-                    </span>
-                    <span class="yt-title">Ali Raza Clips</span>
-                    <span class="yt-handle">@AliRazaClips</span>
-                </a>
+            <div class="creator-board">
+                <h2 class="creator-heading">Content Creator</h2>
+                <p class="bio-text">
+                    Assalam O Alaikum, myself Ali Raza. I create daily vlogs, shorts, infotainment videos and live streams. Subscribe my YouTube channel and follow me on social media platforms to get the latest update.
+                </p>
             </div>
         </section>
 
-        <!-- 3. SOCIAL MEDIA PLATFORMS TILE -->
-        <section class="bento-tile" aria-labelledby="social-heading">
-            <div class="tile-header">
-                <h2 id="social-heading" class="tile-label">Social Media Platforms</h2>
-            </div>
+        <!-- 2. YOUTUBE SECTION -->
+        <section class="youtube-section" aria-labelledby="youtube-heading">
+            <h2 id="youtube-heading" class="yt-heading">YouTube</h2>
+            <p class="yt-channel-name">Ali Raza</p>
+            <p class="yt-handle">@AliRazaDotpk</p>
 
-            <div class="social-grid">
-                <!-- Facebook -->
-                <a href="https://www.facebook.com/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
-                   aria-label="Facebook (@AliRazaDotPk)" class="social-item">
-                    <span class="social-circle fb-tint">
+            <a href="https://www.youtube.com/@AliRazaDotpk" target="_blank" rel="noopener noreferrer"
+               aria-label="Subscribe to Ali Raza on YouTube (@AliRazaDotpk)" class="yt-circle-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+            </a>
+        </section>
+
+        <!-- 3. SOCIAL MEDIA & CENTERED CONTACT -->
+        <div class="bottom-cluster">
+
+            <!-- Social Media -->
+            <section class="social-section" aria-labelledby="social-heading">
+                <h2 id="social-heading" class="section-title">Social Media</h2>
+
+                <div class="social-row">
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
+                       aria-label="Facebook (@AliRazaDotPk)" class="social-circle brand-fb">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
                         </svg>
-                    </span>
-                    <span class="social-label">Facebook</span>
-                </a>
+                    </a>
 
-                <!-- Instagram -->
-                <a href="https://www.instagram.com/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
-                   aria-label="Instagram (@AliRazaDotPk)" class="social-item">
-                    <span class="social-circle ig-tint">
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
+                       aria-label="Instagram (@AliRazaDotPk)" class="social-circle brand-ig">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                         </svg>
-                    </span>
-                    <span class="social-label">Instagram</span>
-                </a>
+                    </a>
 
-                <!-- TikTok -->
-                <a href="https://www.tiktok.com/@AliRazaDotPk" target="_blank" rel="noopener noreferrer"
-                   aria-label="TikTok (@AliRazaDotPk)" class="social-item">
-                    <span class="social-circle tt-tint">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
-                        </svg>
-                    </span>
-                    <span class="social-label">TikTok</span>
-                </a>
-
-                <!-- X -->
-                <a href="https://x.com/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
-                   aria-label="X (@AliRazaDotPk)" class="social-item">
-                    <span class="social-circle x-tint">
+                    <!-- X -->
+                    <a href="https://x.com/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
+                       aria-label="X (@AliRazaDotPk)" class="social-circle brand-x">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
                         </svg>
-                    </span>
-                    <span class="social-label">X</span>
-                </a>
+                    </a>
 
-                <!-- Snapchat -->
-                <a href="https://www.snapchat.com/add/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
-                   aria-label="Snapchat (@AliRazaDotPk)" class="social-item">
-                    <span class="social-circle sc-tint">
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/@AliRazaDotPk" target="_blank" rel="noopener noreferrer"
+                       aria-label="TikTok (@AliRazaDotPk)" class="social-circle brand-tt">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                        </svg>
+                    </a>
+
+                    <!-- Snapchat -->
+                    <a href="https://www.snapchat.com/add/AliRazaDotPk" target="_blank" rel="noopener noreferrer"
+                       aria-label="Snapchat (@AliRazaDotPk)" class="social-circle brand-sc">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.055-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/>
                         </svg>
-                    </span>
-                    <span class="social-label">Snapchat</span>
-                </a>
+                    </a>
 
-                <!-- WhatsApp Channel -->
-                <a href="https://whatsapp.com/channel/0029Vb9AjfXFHWq0UTdjcb25" target="_blank" rel="noopener noreferrer"
-                   aria-label="WhatsApp Channel" class="social-item">
-                    <span class="social-circle wa-tint">
+                    <!-- WhatsApp Channel -->
+                    <a href="https://whatsapp.com/channel/0029Vb9AjfXFHWq0UTdjcb25" target="_blank" rel="noopener noreferrer"
+                       aria-label="WhatsApp Channel" class="social-circle brand-wa">
                         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.049A9.903 9.903 0 0 0 12.031 2zm5.822 14.273c-.245.691-1.423 1.321-1.976 1.404-.507.076-1.148.108-1.853-.116-.428-.136-.977-.318-1.681-.622-2.957-1.277-4.888-4.253-5.035-4.45-.147-.197-1.202-1.599-1.202-3.051 0-1.452.761-2.166 1.031-2.461.27-.295.59-.369.787-.369.197 0 .393.002.565.01.181.009.424-.069.663.506.245.591.835 2.041.909 2.189.074.148.123.32.025.517-.098.197-.147.32-.295.492-.147.172-.31.385-.443.517-.147.147-.301.307-.129.602.172.295.764 1.261 1.641 2.043 1.128 1.006 2.079 1.318 2.374 1.466.295.148.467.123.639-.074.172-.197.737-.861.934-1.156.197-.295.393-.246.663-.148.27.098 1.721.812 2.016.959.295.148.491.222.565.345.074.123.074.713-.171 1.404z"/>
                         </svg>
-                    </span>
-                    <span class="social-label">WhatsApp Channel</span>
-                </a>
-            </div>
-        </section>
+                    </a>
+                </div>
+            </section>
 
-        <!-- 4. CONTACT ACTION TILE -->
-        <section class="bento-tile contact-tile" aria-labelledby="contact-heading">
-            <div class="tile-header" style="margin-bottom: 5px;">
-                <h2 id="contact-heading" class="tile-label">Contact</h2>
-            </div>
-
-            <div class="contact-body">
-                <p class="contact-text">
-                    For collaborations, appreciation, or business inquiries, email at
-                    <span class="contact-email">Mail@Aliraza.pk</span>
+            <!-- Contact (Centered, Plain Text Email) -->
+            <section class="contact-section" aria-labelledby="contact-heading">
+                <h2 id="contact-heading" class="section-title">Contact</h2>
+                <p class="contact-message">
+                    For business inquiry, collaboration and support send email at <span class="contact-email-text">Mail@Aliraza.pk</span>
                 </p>
+            </section>
 
-                <a href="mailto:Mail@Aliraza.pk" aria-label="Send email to Mail@Aliraza.pk" class="mail-badge">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect width="20" height="16" x="2" y="4" rx="2"/>
-                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                    </svg>
-                </a>
-            </div>
-        </section>
+        </div>
 
     </main>
 
-    <!-- 5. FOOTER -->
+    <!-- 4. FOOTER -->
     <footer class="site-footer">
         <p>&copy; 2026 <a href="https://aliraza.pk">Aliraza.pk</a>. All rights reserved.</p>
     </footer>
