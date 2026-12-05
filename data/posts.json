@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "new-1",
+    "category": "news",
+    "date": "Latest Post",
+    "titleEn": "Abc ",
+    "subtitleEn": "This is first ",
+    "titleUr": "Abc",
+    "imageUrl": "assets/uploads/test.jpg",
+    "bodyEn": "Asdffghuihcffgvv",
+    "bodyUr": "Vhjbcfyhjb cggh"
+  }
+]
