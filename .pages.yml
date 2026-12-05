@@ -1,0 +1,49 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: posts
+    label: Posts
+    path: data/posts.json
+    type: json
+    format: raw
+    fields:
+      - name: id
+        label: Post ID (unique, e.g. news-7)
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          - news
+          - books
+          - biography
+          - islam
+          - blog
+        required: true
+      - name: date
+        label: Label / Date
+        type: string
+        default: Latest Post
+      - name: titleEn
+        label: Title (English)
+        type: string
+        required: true
+      - name: subtitleEn
+        label: Short Subtitle (English)
+        type: string
+      - name: titleUr
+        label: Title (Urdu)
+        type: string
+      - name: imageUrl
+        label: Cover Image
+        type: image
+      - name: bodyEn
+        label: Body Paragraphs (English)
+        type: rich-text
+      - name: bodyUr
+        label: Body Paragraphs (Urdu)
+        type: rich-text
+        
