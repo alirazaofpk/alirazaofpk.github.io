@@ -5,9 +5,9 @@ media:
 content:
   - name: posts
     label: Posts
+    type: file
     path: data/posts.json
-    type: json
-    format: raw
+    list: true
     fields:
       - name: id
         label: Post ID (unique, e.g. news-7)
@@ -17,11 +17,12 @@ content:
         label: Category
         type: select
         options:
-          - news
-          - books
-          - biography
-          - islam
-          - blog
+          values:
+            - news
+            - books
+            - biography
+            - islam
+            - blog
         required: true
       - name: date
         label: Label / Date
